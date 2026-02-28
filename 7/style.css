@@ -1,0 +1,22 @@
+body {
+    background-color: #f1f8f1; /* Light greenish tint from image */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-bottom: 80px; /* Space for footer */
+}
+
+.border {
+    border: 1px solid #ced4da !important;
+}
+
+#output {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    margin-top: 10px;
+}
