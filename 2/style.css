@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Viewport Height */
+  margin: 0;
+}
+
+main{
+  flex: 1; /* Pushes footer down */
+}
+
+.navbar{
+    background-color: #1d3557 !important;
+    .navbar-brand{
+        color: white !important;
+    }
+}
+
+footer{
+    flex-shrink: 0;
+    background-color: #1d3557 !important;
+    color: white;
+    text-align: center;
+}
